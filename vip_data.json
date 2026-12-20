@@ -3,8 +3,8 @@
     "1E29882AD33E"
   ],
   "announcement": "让我们准备迎接新年吧!",
-  "latest_version": "2.0.6",
-  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/%E6%9B%B4%E6%96%B0",
-  "update_notes": "[#] 文件补齐速度大幅提升：库文件 / 资源文件改为 50 线程并发下载\n[#] 文件补齐增加 sha1 校验，已完整文件不再重复下载\n[#] 主程序 / 库文件 / 资源文件下载均支持 BMCLAPI 镜像自动回退\n[#] 修复 Forge 安装器下载失败问题（双源自动回退）\n[#] 修复 NeoForge 安装器下载失败问题（双源自动回退）\n[#] 修复 Fabric 安装提示 HTTP 400 的问题\n[#] 修复 Fabric / Quilt 安装后无法启动问题（自动补全依赖库）\n[#] 修复 Forge / NeoForge 版本号重复拼接导致 404 的问题\n[#] 修复游戏内中文事件消息乱码问题\n[#] 加载器安装完成后自动校验文件完整性\n[#] 进度显示更平滑，校验进度实时输出到控制台\n[#] 版本号更新为 2.0.6",
+  "latest_version": "2.0.7",
+  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/2.0.8",
+  "update_notes": "=====================================================\n  Galax·Launcher v2.0.7 更新内容\n  发布日期：2026年12月20日\n=====================================================\n\n【性能与文件补齐】\n[#] 文件补齐改为 50 线程并发，库文件 / 资源文件下载大幅提速\n[#] 库文件与资源文件下载支持 BMCLAPI 镜像自动回退官方源\n[#] 主程序下载优先走 BMCLAPI 镜像，失败回退官方\n[#] 校验进度实时输出到控制台，补齐完成直接 100%\n\n【模组加载器】\n[+] 自动生成 launcher_profiles.json，修复 Forge/NeoForge 安装器报\n    \"There is no Minecraft launcher profile\" 的问题\n[#] Forge / NeoForge 安装器支持弹窗 UI，自动定位当前 .minecraft 目录\n[#] Fabric / Quilt 安装后自动补全依赖库，避免安装后无法启动\n[#] Fabric 安装前清洗版本号，过滤控制字符，修复 HTTP 400\n[#] 统一加载器安装对话框：确认安装、进度条、完成/失败提示\n[#] Forge / NeoForge 修复版本号重复拼接导致 404 的问题\n\n【Modrinth 浏览器】\n[+] Modrinth 列表默认只加载 30 个，滑到底部后显示“加载更多”\n[+] 每个条目左侧异步加载项目图标，带本地 icon_cache 缓存\n[+] 双击项目详情弹窗顶部显示预览截图（gallery）\n[#] 搜索结果支持 offset 分页，不再一次性卡死 UI\n[#] 修复同步下载图标导致启动器“未响应”的问题\n\n【版本列表】\n[#] 版本选择弹窗显示全部正式版、快照、Beta、Alpha，不再截断旧版本\n\n【游戏输出】\n[#] Java 子进程输出改为 UTF-8 解码，修复中文事件消息乱码\n[#] 异常字符使用 replace，避免输出中断",
   "price": "23.33"
 }
