@@ -3,8 +3,8 @@
     "1E29882AD33E"
   ],
   "announcement": "让我们准备迎接新年吧!",
-  "latest_version": "2.0.5",
-  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/gx",
-  "update_notes": "[#]修复无法显示支付二维码\n[#]修复动游戏没有背景游戏没有音效\n[#]修复公告有时候不显示\n[#]修复无法使用模组安装器",
+  "latest_version": "2.0.6",
+  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/%E6%9B%B4%E6%96%B0",
+  "update_notes": "[#] 文件补齐速度大幅提升：库文件 / 资源文件改为 50 线程并发下载\n[#] 文件补齐增加 sha1 校验，已完整文件不再重复下载\n[#] 主程序 / 库文件 / 资源文件下载均支持 BMCLAPI 镜像自动回退\n[#] 修复 Forge 安装器下载失败问题（双源自动回退）\n[#] 修复 NeoForge 安装器下载失败问题（双源自动回退）\n[#] 修复 Fabric 安装提示 HTTP 400 的问题\n[#] 修复 Fabric / Quilt 安装后无法启动问题（自动补全依赖库）\n[#] 修复 Forge / NeoForge 版本号重复拼接导致 404 的问题\n[#] 修复游戏内中文事件消息乱码问题\n[#] 加载器安装完成后自动校验文件完整性\n[#] 进度显示更平滑，校验进度实时输出到控制台\n[#] 版本号更新为 2.0.6",
   "price": "23.33"
 }
