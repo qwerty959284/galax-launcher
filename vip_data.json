@@ -2,7 +2,7 @@
   "activated_devices": [
     "1E29882AD33E"
   ],
-  "announcement": "让我们准备迎接新年吧!",
+  "announcement": "跨年优惠来喽！",
   "latest_version": "2.0.9",
   "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/9",
   "update_notes": "Galax·Launcher v2.0.9 更新公告\n\n[+] LittleSkin 登录成功后自动保存，下次启动自动登录\n[#] 启动游戏前自动关闭冲突的 Java 进程\n[#] 隐藏启动游戏时的黑色命令窗口\n[#] Modrinth 默认按当前 MC 版本过滤，新版模组/整合包正常显示\n[#] 详情页只显示当前版本对应版本，按新→旧排序\n[#] 修复 Forge / Fabric / Quilt / NeoForge 启动误报“校验失败”\n[#] 修复 Forge 安装器缺少 launcher_profiles.json\n[#] 修复游戏内中文事件消息乱码\n[#] Modrinth 默认 30 个，滑到底才出现“加载更多”\n[#] 图标异步加载 + 本地缓存，打开列表不卡\n[#] 详情弹窗支持预览截图\n[#] 版本选择显示全部旧版本\n[#] 文件补齐保持 50 线程并发 + 镜像回退\n[#] 版本号更新为 2.0.9\n\n其余功能保持不变",
