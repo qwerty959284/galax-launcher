@@ -3,8 +3,8 @@
     "1E29882AD33E"
   ],
   "announcement": "跨年优惠来喽！",
-  "latest_version": "2.1.0",
-  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/1",
-  "update_notes": "Galax·Launcher v2.1.0 更新公告\n\n[#] 模组 / 资源包 / 光影 / 整合包 搜索改为全版本显示\n[#] 点开项目后可在版本列表里搜索对应 MC 版本\n[#] 没有对应版本时会给出明确提示\n[#] 微软正版登录按钮暂改为“敬请期待”，审核通过后启用\n[#] 修复部分加载器版本启动校验问题\n[#] 优化启动前进程清理，减少文件占用报错\n[#] 隐藏启动游戏时的黑色命令窗口\n[#] 保持 LittleSkin 自动登录\n[#] 版本号更新为 2.1.0\n\n其余功能保持不变，感谢支持！",
+  "latest_version": "2.1.1",
+  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/2.1.1",
+  "update_notes": "Galax·Launcher v2.1.1 更新公告\n\n[+] 微软正版登录正式启用（审核已通过）\n[+] 正版登录自动保存，下次启动自动恢复\n[+] 异常退出游戏自动弹窗，并生成错误报告\n[+] 右下角托盘提示，可一键打开错误报告\n[#] 日志面板改为 PCL 风格，带时间/级别\n[#] 界面整体美化，更接近 PCL 风格\n[#] 优化启动流程和状态提示\n[#] 版本号更新为 2.1.1\n\n感谢支持！",
   "price": "12.66"
 }
