@@ -3,8 +3,8 @@
     "C89F31489EA0"
   ],
   "announcement": "跨年优惠来喽！",
-  "latest_version": "2.1.1",
-  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/2.1.1",
-  "update_notes": "Galax·Launcher v2.1.1 更新公告\n\n[+] 微软正版登录正式启用（审核已通过）\n[+] 正版登录自动保存，下次启动自动恢复\n[+] 异常退出游戏自动弹窗，并生成错误报告\n[+] 右下角托盘提示，可一键打开错误报告\n[#] 日志面板改为 PCL 风格，带时间/级别\n[#] 界面整体美化，更接近 PCL 风格\n[#] 优化启动流程和状态提示\n[#] 版本号更新为 2.1.1\n\n感谢支持！",
+  "latest_version": "2.1.2",
+  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/galax2.1.2",
+  "update_notes": "Galax·Launcher v2.1.2 更新公告\n\n[#] 登录方式调整为：正版登录 / LITTLE SKIN 登录 / 离线登录\n[+] 正版登录全自动流程：自动复制代码、自动打开浏览器、自动检测结果\n[+] 正版登录成功后自动关闭授权窗口并提示“登陆成功你好：用户名”\n[#] 正版授权弹窗按钮统一改为“取消登录”\n[#] 恢复之前的长方形登录卡片样式\n[#] 修复模组加载器 HTTP 400 和无法修补文件的问题\n[#] 修复 Forge / Fabric / Quilt / NeoForge 安装与文件补全\n[#] 修复 VIP 不透明度 100% 仍半透明的问题\n[+] 下载 Java 后自动复制到 C:\\Program Files 并配置全局环境变量\n[#] 版本号更新为 2.1.2\n\n其余功能保持不变",
   "price": "12.66"
 }
