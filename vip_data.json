@@ -3,8 +3,8 @@
     "1E29882AD33E"
   ],
   "announcement": "跨年优惠来喽！",
-  "latest_version": "2.1.3",
-  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/galaxy2.0.3",
-  "update_notes": "Galax·Launcher v2.1.3 更新公告\n\n[+] 登录区新增头像显示：正版登录 / LITTLE SKIN 登录 / 离线登录均显示对应头像\n[+] 正版登录新增“修改皮肤”“修改披风”功能入口\n[#] 登录区保持长方形卡片样式，内容在左侧排列\n[#] 正版登录全自动流程：自动复制代码、打开浏览器、自动检测登录结果\n[#] 登录成功后关闭旧弹窗，弹出“登陆成功你好：用户名”\n[#] 正版授权弹窗按钮改为“取消登录”\n[#] 修复模组加载器 HTTP 400 及无法修补文件问题\n[#] 修复 VIP 不透明度 100% 时仍半透明的问题\n[+] 下载 Java 后自动复制到 C:\\Program Files 并配置全局环境变量\n[#] 版本号更新为 2.1.3\n\n其余功能保持不变",
+  "latest_version": "2.1.4",
+  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/galaxy2.1.4",
+  "update_notes": "Galax·Launcher v2.1.4 更新公告\n\n[#] 修复无法正版登录\n[#] 版本号更新为 2.1.4\n\n其余功能保持不变",
   "price": "12.66"
 }
