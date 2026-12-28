@@ -3,8 +3,8 @@
     "1E29882AD33E"
   ],
   "announcement": "跨年优惠来喽！",
-  "latest_version": "2.1.4",
-  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/galaxy2.1.4",
-  "update_notes": "Galax·Launcher v2.1.4 更新公告\n\n[#] 修复无法正版登录\n[#] 版本号更新为 2.1.4\n\n其余功能保持不变",
+  "latest_version": "2.1.5",
+  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/galaxy5",
+  "update_notes": "Galax·Launcher v2.1.5 更新公告\n发布日期：2026年12月28日\n\n[+] 顶部导航栏新增“🌐 联机”独立页面\n[+] 联机页支持创建房间、生成连接地址、一键复制、关闭房间\n[+] 房主自动启动 frp 端口映射，好友直接填地址进游戏\n[#] 微软正版登录正式启用，不再提示“敬请期待”\n[#] 正版登录支持自动复制代码、打开浏览器、自动检测并提示登录成功\n[+] 正版登录新增头像与“修改皮肤 / 修改披风”入口\n[#] LITTLE SKIN 登录、离线登录同样显示头像\n[#] 修复 Forge 启动缺少 log4j-core 模块的问题\n[#] 修复模组加载器 HTTP 400 与文件修补问题\n[#] VIP 不透明度 100% 时完全变为不透明\n[+] 下载 Java 后自动复制到 C:\\Program Files 并配置全局环境变量\n[#] 版本号更新为 2.1.5\n\n其余功能保持不变",
   "price": "12.66"
 }
