@@ -3,8 +3,8 @@
     "1E29882AD33E"
   ],
   "announcement": "愿你在新的一年里，平安顺遂，开心常伴，所行皆坦途，所遇皆温暖，一步步走向自己期待的模样。新年快乐！",
-  "latest_version": "2.1.7",
-  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/2.1.7",
-  "update_notes": "Galax·Launcher v2.1.7 更新公告\n发布日期：2026年12月29日\n\n[+] 联机加入房间后，Minecraft 多人游戏下方自动出现局域网房间\n[+] 新增本地 TCP 转发与局域网发现响应，点击房间即可直接进入\n[#] 房间号仍由房主创建，朋友只需输入 6 位数字\n[#] frpc.exe 继续内置打包，无需额外安装\n[#] 版本号更新为 2.1.7\n\n其余功能保持不变",
+  "latest_version": "2.1.8",
+  "update_url": "https://github.com/qwerty959284/galax-download/releases/tag/2.1.8",
+  "update_notes": "Galax·Launcher v2.1.8 更新公告\n发布日期：2026年12月29日\n\n[+] 加入房间后自动把本机连接写入多人游戏服务器列表\n[+] 朋友进游戏后直接在「多人游戏」列表看到房间，双击即可加入\n[+] 全程只使用 127.0.0.1 本地转发端口，不显示、不复制服务器真实 IP\n[#] 移除不稳定的局域网发现模拟，改为稳定的服务器列表写入\n[#] 恢复启动错误日志完整输出到控制台\n[#] 恢复之前 PCL 风格的卡片和布局\n[#] 保持 frpc.exe 内置、房间号创建/关闭、房间过期清理\n[#] 修复 Forge 启动缺少 log4j-core、模组加载器 HTTP 400、文件修补问题\n[#] VIP 不透明度 100% 时完全不透明\n[#] 版本号更新为 2.1.8\n\n其余功能保持不变",
   "price": "6"
 }
